@@ -1,0 +1,24 @@
+# C++ / CMake 编译产物
+build/
+*.o
+*.so
+cmake-build-*/
+
+# ROS 2 编译产物
+install/
+log/
+
+# 模型文件 (重要：Engine 文件少则几十M，多则上百M，绝对不能传 Git！)
+*.engine
+*.pt
+
+# 编辑器/系统缓存
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 测试生成的图片
+result*.jpg
+*.jpg

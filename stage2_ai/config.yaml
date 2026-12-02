@@ -1,0 +1,11 @@
+model:
+  engine_path: "models/yolov8n_fp16.engine"
+  input_width: 640
+  input_height: 640
+
+inference:
+  conf_threshold: 0.45
+  nms_threshold: 0.5
+
+input:
+  image_path: "assets/bus.jpg"
