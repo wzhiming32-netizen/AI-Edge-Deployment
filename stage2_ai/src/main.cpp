@@ -1,3 +1,30 @@
+// #include <iostream>
+// #include <chrono>
+// #include <opencv2/opencv.hpp>
+// #include "yolo_detector.h"
+
+// int main() {
+//     cv::Mat img = cv::imread("../assets/bus.jpg");
+//     if (img.empty()) return -1;
+
+//     YoloDetector detector("../models/yolov8n.onnx");
+
+//     int loop_count = 100;
+//     double total_time_ms = 0;
+//     cv::Mat result;
+
+//     for (int i = 0; i < loop_count; ++i) {
+//         auto start = std::chrono::high_resolution_clock::now();
+//         result = detector.detect(img);
+//         auto end = std::chrono::high_resolution_clock::now();
+//         total_time_ms += std::chrono::duration<double, std::milli>(end - start).count();
+//     }
+
+//     cv::imwrite("result.jpg", result);
+//     double avg_time = total_time_ms / loop_count;
+//     std::cout << "🔥 平均耗时: " << avg_time << " ms | FPS: " << (1000.0 / avg_time) << std::endl;
+//     return 0;
+// }
 #include <filesystem> // 引入文件系统库，用于检测路径
 #include <iostream>
 #include <chrono>
